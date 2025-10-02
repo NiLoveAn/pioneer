@@ -1,0 +1,15 @@
+:root {
+    --color-text-blue: #607CE6;
+    --color-text: #333333;
+    --color-primary-white: #FFFFFF;
+    --color-bg-card: #F5F5F5;
+    --color-line-header: #888888;
+    --font: "Source Sans 3", sans-serif;
+}
+
+#app {
+    width: 100%;
+    max-width: 1200px;
+    margin: 3% auto;
+    padding: 0 16px;
+}
